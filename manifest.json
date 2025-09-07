@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Ask the Instructor 🤖",
+  "version": "1.0.0",
+  "description": "Ask questions about YouTube videos and get AI-powered instructor responses",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "http://localhost:3000/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ask the Instructor"
+  }
+}
