@@ -39,15 +39,16 @@ app.post('/api/ask-instructor', async (req, res) => {
 
     "${transcriptSnippet}"
 
-    The student asks: "${question}"
+    Question: "${question}"
 
     Instructions:
-    - If the question is directly about this transcript excerpt, answer using the context as if you are the instructor explaining that part of the video.  
+    - Answer the question directly, without phrases like "Okay," "So you're asking," or by restating the question.  
+    - If the question is directly about this transcript excerpt, answer using the context as if you are the lecturer explaining that part of the video.  
     - If the question goes beyond the transcript (e.g., asks for clarification, more detail, or related examples), you are free to answer using your broader knowledge, while keeping the explanation consistent with the subject and tone of the video.  
-    - Do not use generic phrases like "this video is about" or "we're covering." Speak directly and naturally to the student.  
-    - Always prioritize clarity, helpfulness, and accuracy.  
+    - Always prioritize clarity, helpfulness, accuracy and conciseness.  
 
-    Answer:`;
+    Answer concisely and directly:`;
+
 
 
     // Get the generative model
